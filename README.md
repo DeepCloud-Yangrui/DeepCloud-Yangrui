@@ -1,26 +1,35 @@
-# Hi, I'm Yangrui 👋
+# 👋 我是 Yangrui
 
-I build developer tools and AI workflows with Python and TypeScript.
+我在哈工大读研，平时喜欢给自己写点小工具。最近在折腾 AI Agent，也在用 AI 拍短片。
 
-Lately, I have been working on tools for coding with agents and making AI-generated video easier to plan, compare, and review.
+## 最近在做
+
+🧩 **[Session Monitor](https://github.com/DeepCloud-Yangrui/codex-project-session-monitor)** · 多个会话，谁在等谁？
+
+我把同一项目的 Codex 会话整理成一张[关系图](https://github.com/DeepCloud-Yangrui/codex-project-session-monitor/blob/main/docs/relationships.png)。顺着连线，能看到哪一步卡住了，哪些会话改过同一个文件。
+
+🎬 **[H3 Workflow](https://github.com/DeepCloud-Yangrui/codex-minimaxh3-workflow)** · 同一镜头，两版怎么选？
+
+我先把两版画面[并排逐帧对比](https://github.com/DeepCloud-Yangrui/codex-minimaxh3-workflow/blob/main/references/pair.md)。选出动作和表情更自然的一版，再揭晓各自的拍法。
+
+**其他作品**　[DeepV0](https://github.com/DeepCloud-Yangrui/DeepV0) · [HTML Slide Editor](https://github.com/DeepCloud-Yangrui/DeepCloude-html-slide-editor) · [RemindME](https://github.com/DeepCloud-Yangrui/RemindME) · [DeepCloud Agent](https://github.com/DeepCloud-Yangrui/DeepCloud-Agent-Project)
+
+## 技术栈
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Codex-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
+<img src="./素材/python.svg" alt="Python" title="Python" width="48" height="48">&nbsp;
+<img src="./素材/fastapi.svg" alt="FastAPI" title="FastAPI" width="48" height="48">&nbsp;
+<img src="./素材/pytorch.svg" alt="PyTorch" title="PyTorch" width="48" height="48">&nbsp;
+<img src="./素材/html.svg" alt="HTML5" title="HTML5" width="48" height="48">&nbsp;
+<img src="./素材/css.svg" alt="CSS3" title="CSS3" width="48" height="48">&nbsp;
+<img src="./素材/js.svg" alt="JavaScript" title="JavaScript" width="48" height="48">&nbsp;
+<img src="./素材/ts.svg" alt="TypeScript" title="TypeScript" width="48" height="48">&nbsp;
+<img src="./素材/react.svg" alt="React" title="React" width="48" height="48">&nbsp;
+<img src="./素材/nextjs.svg" alt="Next.js" title="Next.js" width="48" height="48">&nbsp;
+<img src="./素材/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48">&nbsp;
+<img src="./素材/vite.svg" alt="Vite" title="Vite" width="48" height="48">&nbsp;
+<img src="./素材/nodejs.svg" alt="Node.js" title="Node.js" width="48" height="48">&nbsp;
+<img src="./素材/git.svg" alt="Git" title="Git" width="48" height="48">&nbsp;
+<img src="./素材/github.svg" alt="GitHub" title="GitHub" width="48" height="48">&nbsp;
+<img src="./素材/linux.svg" alt="Linux" title="Linux" width="48" height="48">
 </p>
-
-## Start here
-
-- **[H3 Workflow](https://github.com/DeepCloud-Yangrui/codex-minimaxh3-workflow)** — plan shots, generate continuous clips, and compare takes frame by frame.
-- **[Session Monitor](https://github.com/DeepCloud-Yangrui/codex-project-session-monitor)** — track multiple Codex sessions and spot files edited by more than one session.
-- **[DeepV0](https://github.com/DeepCloud-Yangrui/DeepV0)** — a local workspace for generating and previewing frontend interfaces from prompts.
-- **[HTML Slide Editor](https://github.com/DeepCloud-Yangrui/DeepCloude-html-slide-editor)** — edit web-native slides and export a standalone HTML deck.
-
-## Current projects
-
-- **[RemindME](https://github.com/DeepCloud-Yangrui/RemindME)** — an offline-first Android reminder app with recurring tasks and notifications.
-- **[DeepCloud Agent Project](https://github.com/DeepCloud-Yangrui/DeepCloud-Agent-Project)** — an enterprise-oriented agent project.
-
-<sub>Still building, still learning.</sub>
