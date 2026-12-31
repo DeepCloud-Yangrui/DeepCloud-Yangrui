@@ -16,6 +16,15 @@
 
 **其他作品**　[DeepV0](https://github.com/DeepCloud-Yangrui/DeepV0) · [HTML Slide Editor](https://github.com/DeepCloud-Yangrui/DeepCloude-html-slide-editor) · [RemindME](https://github.com/DeepCloud-Yangrui/RemindME) · [DeepCloud Agent](https://github.com/DeepCloud-Yangrui/DeepCloud-Agent-Project)
 
+## AI 编程足迹
+
+<a href="https://tokscale.ai/u/DeepCloud-Yangrui">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/DeepCloud-Yangrui/svg?template=classic&amp;theme=dark&amp;color=green&amp;graph=1&amp;rank=total">
+    <img src="https://tokscale.ai/api/embed/DeepCloud-Yangrui/svg?template=classic&amp;theme=light&amp;color=green&amp;graph=1&amp;rank=total" alt="Tokscale：我的 Token 用量、API 等效费用、排名和年度热力图" width="680">
+  </picture>
+</a>
+
 ## 技术栈
 
 <p>
