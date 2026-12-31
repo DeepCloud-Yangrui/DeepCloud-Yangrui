@@ -2,6 +2,8 @@
 
 我在哈工大读研，平时喜欢给自己写点小工具。最近做 AI Agent，也在做一些AIGC图片和视频。
 
+**个人网站**　[deepcloud-yangrui.github.io](https://deepcloud-yangrui.github.io/)
+
 ## 最近在做
 
 🧩 **[Session Monitor](https://github.com/DeepCloud-Yangrui/codex-project-session-monitor)** · 多个会话，谁在等谁？
